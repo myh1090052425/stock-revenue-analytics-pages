@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>stock-revenue-analytics</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2328; background: #f6f8fa; }
+    header { background: #fff; border-bottom: 1px solid #d8dee4; padding: 22px 24px 16px; }
+    main { max-width: 1180px; margin: 0 auto; padding: 22px 18px 42px; }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    h2 { margin: 24px 0 10px; font-size: 18px; }
+    .meta { color: #59636e; font-size: 13px; line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .card { background: #fff; border: 1px solid #d8dee4; border-radius: 6px; padding: 13px 14px; }
+    .label { color: #59636e; font-size: 12px; margin-bottom: 6px; }
+    .value { font-size: 18px; font-weight: 650; }
+    .text { background: #fff; border: 1px solid #d8dee4; border-radius: 6px; padding: 14px; line-height: 1.65; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d8dee4; border-radius: 6px; overflow: hidden; }
+    th, td { border-bottom: 1px solid #eaeef2; padding: 9px 10px; text-align: left; font-size: 13px; vertical-align: top; }
+    th { background: #f6f8fa; font-weight: 650; }
+    a { color: #0969da; text-decoration: none; margin-right: 16px; white-space: nowrap; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>stock-revenue-analytics</h1>
+  <div class="meta">生成时间：2026-06-28T21:24:22。公开页只包含分析摘要和下载附件，不包含数据库连接或本地日志。</div>
+</header>
+<main>
+  <section class="grid">
+    <div class="card"><div class="label">榜首</div><div class="value">002080.SZ 中材科技</div></div>
+    <div class="card"><div class="label">Top100</div><div class="value">100 行 / 重复 0</div></div>
+    <div class="card"><div class="label">进出榜</div><div class="value">进 0 / 出 0</div></div>
+    <div class="card"><div class="label">标签变化</div><div class="value">0 只</div></div>
+  </section>
+
+  <h2>下载</h2>
+  <div class="text"><a href="site/downloads/latest_screen.xlsx">下载最新榜单 Excel</a>
+<a href="site/downloads/latest_report.xlsx">下载差异报告 Excel</a>
+<a href="site/downloads/latest_report.json">下载差异 JSON</a></div>
+
+  <h2>结构摘要</h2>
+  <div class="text">
+    <strong>标签层级：</strong>5标签 10只 / 4标签 64只 / 3标签 26只<br />
+    <strong>标签命中：</strong>主升浪 75 / 热点题材 95 / 机构抱团 48 / 主力持资 5 / 养老保险 97 / 北向资金 64<br />
+    <strong>行业集中：</strong>C39计算机、通信和其他电子设备制造业 39只 / J66货币金融服务 10只 / C26化学原料和化学制品制造业 8只 / C35专用设备制造业 8只 / C38电气机械和器材制造业 5只 / C30非金属矿物制品业 4只 / M73研究和试验发展 3只 / D44电力、热力生产和供应业 3只<br />
+    <strong>题材集中：</strong>半导体 16 / 人工智能 14 / 存储芯片 13 / 机器人概念 13 / 元件 11 / 光纤概念 10 / 银行 10 / 商业航天 9 / 通信设备 7 / 创新药 6 / 化学制品 6 / 光学光电子 5
+  </div>
+
+  <h2>Top10</h2>
+  <table>
+    <thead><tr><th>排名</th><th>代码</th><th>名称</th><th>标签数</th><th>综合分</th><th>总市值(亿元)</th><th>热点题材/行业</th></tr></thead>
+    <tbody><tr><td>1</td><td>002080.SZ</td><td>中材科技</td><td>5</td><td>59.36</td><td>1639.02</td><td>商业航天 / 人气榜Top39</td></tr>
+<tr><td>2</td><td>300308.SZ</td><td>中际旭创</td><td>5</td><td>58.81</td><td>13983.82</td><td>通信设备 / 人气榜Top52</td></tr>
+<tr><td>3</td><td>600176.SH</td><td>中国巨石</td><td>5</td><td>55.24</td><td>2967.12</td><td>人气榜Top5</td></tr>
+<tr><td>4</td><td>600183.SH</td><td>生益科技</td><td>5</td><td>54.22</td><td>4335.98</td><td>元件 / 存储芯片 / 人气榜Top59</td></tr>
+<tr><td>5</td><td>300433.SZ</td><td>蓝思科技</td><td>5</td><td>53.68</td><td>2934.45</td><td>商业航天 / 机器人概念 / 人气榜Top99</td></tr>
+<tr><td>6</td><td>688041.SH</td><td>海光信息</td><td>5</td><td>53.66</td><td>8016.64</td><td>人工智能 / 半导体</td></tr>
+<tr><td>7</td><td>603259.SH</td><td>药明康德</td><td>5</td><td>52.63</td><td>3526.2</td><td>创新药</td></tr>
+<tr><td>8</td><td>600160.SH</td><td>巨化股份</td><td>5</td><td>52.31</td><td>1375.52</td><td>化学制品 / 人气榜Top75</td></tr>
+<tr><td>9</td><td>002938.SZ</td><td>鹏鼎控股</td><td>5</td><td>51.91</td><td>2572.0</td><td>元件 / 商业航天</td></tr>
+<tr><td>10</td><td>002463.SZ</td><td>沪电股份</td><td>5</td><td>51.76</td><td>2834.2</td><td>元件 / 人气榜Top93</td></tr></tbody>
+  </table>
+
+  <h2>数据口径</h2>
+  <div class="text">
+    趋势/主力/机构活跃度日期：20260626 / 20260626 / 20260626<br />
+    基金/F10/北向日期：20260331 / 20260331 / 20260331<br />
+    市值覆盖：100/100；市值来源：akshare_limit_pool / eastmoney_realtime_snapshot / normalized_daily_bar
+  </div>
+</main>
+</body>
+</html>
